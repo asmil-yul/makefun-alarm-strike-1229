@@ -46,4 +46,4 @@ mkdirSync(outputDir, { recursive: true });
 writeFileSync(join(outputDir, "entry.txt"), ENTRY + "\n", "utf8");
 
 console.log(ENTRY);
-console.log(`(${ENTRY.length} of ${LIMIT} chars, coffee on wake-up duty)`);
+console.log(`(${ENTRY.length} of ${LIMIT} chars, coffee takes the morning shift)`);
